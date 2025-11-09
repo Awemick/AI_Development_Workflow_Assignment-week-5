@@ -1,0 +1,18 @@
+2025-11-09 12:51:05,294 - INFO - Model and preprocessor loaded successfully
+2025-11-09 12:51:05,421 - INFO - Prediction made: {'prediction': 1, 'probability': 0.62, 'threshold_used': 0.5, 'prediction_time': '2025-11-09T12:51:05.421299', 'risk_level': 'Medium'}
+2025-11-09 12:51:05,450 - INFO - Prediction made: {'prediction': 0, 'probability': 0.185, 'threshold_used': 0.5, 'prediction_time': '2025-11-09T12:51:05.450797', 'risk_level': 'Low'}
+2025-11-09 12:51:30,039 - INFO - Model and preprocessor loaded successfully
+2025-11-09 12:51:30,189 - INFO - Prediction made: {'prediction': 1, 'probability': 0.62, 'threshold_used': 0.5, 'prediction_time': '2025-11-09T12:51:30.189063', 'risk_level': 'Medium'}
+2025-11-09 12:51:30,226 - INFO - Prediction made: {'prediction': 0, 'probability': 0.185, 'threshold_used': 0.5, 'prediction_time': '2025-11-09T12:51:30.226238', 'risk_level': 'Low'}
+2025-11-09 12:51:30,567 - INFO - Model and preprocessor loaded successfully
+2025-11-09 12:51:30,623 - INFO - Prediction made: {'prediction': 1, 'probability': 0.48, 'threshold_used': 0.4, 'prediction_time': '2025-11-09T12:51:30.623715', 'risk_level': 'Medium'}
+2025-11-09 12:52:11,536 - INFO - Model and preprocessor loaded successfully
+2025-11-09 12:52:11,652 - INFO - Prediction made: {'prediction': 1, 'probability': 0.62, 'threshold_used': 0.5, 'prediction_time': '2025-11-09T12:52:11.652215', 'risk_level': 'Medium'}
+2025-11-09 12:52:11,681 - INFO - Prediction made: {'prediction': 0, 'probability': 0.185, 'threshold_used': 0.5, 'prediction_time': '2025-11-09T12:52:11.681472', 'risk_level': 'Low'}
+2025-11-09 12:52:11,779 - INFO - Model and preprocessor loaded successfully
+2025-11-09 12:52:11,799 - INFO - Prediction made: {'prediction': 1, 'probability': 0.48, 'threshold_used': 0.4, 'prediction_time': '2025-11-09T12:52:11.799894', 'risk_level': 'Medium'}
+2025-11-09 13:08:26,134 - INFO - Model and preprocessor loaded successfully
+2025-11-09 13:08:26,251 - INFO - Prediction made: {'prediction': 1, 'probability': 0.635, 'threshold_used': 0.5, 'prediction_time': '2025-11-09T13:08:26.251322', 'risk_level': 'Medium'}
+2025-11-09 13:08:26,280 - INFO - Prediction made: {'prediction': 0, 'probability': 0.17, 'threshold_used': 0.5, 'prediction_time': '2025-11-09T13:08:26.280274', 'risk_level': 'Low'}
+2025-11-09 13:08:26,378 - INFO - Model and preprocessor loaded successfully
+2025-11-09 13:08:26,398 - INFO - Prediction made: {'prediction': 1, 'probability': 0.47, 'threshold_used': 0.4, 'prediction_time': '2025-11-09T13:08:26.398037', 'risk_level': 'Medium'}
